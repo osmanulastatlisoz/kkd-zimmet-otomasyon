@@ -1,0 +1,50 @@
+# ============================================================
+# KVKK / Hassas veri — ASLA commit edilmez
+# ============================================================
+# Personel listeleri (TC, isim, adres, telefon iceriyor)
+*.xlsx
+*.xlsm
+*.csv
+
+# Excel ac�k-dosya lock'lar�
+~$*
+
+# �retilen / yazd�r�lan zimmet belgeleri (her biri 1 personelin TC'sini i�erir)
+OLUSTURULAN/
+YAZDIRILDI/
+
+# Log'lar (personel adlar� ge�iyor)
+yazdirma_log.txt
+eslesmeyenler.txt
+
+# Ge�ici / yedek
+*.tmp
+*.bak
+
+# ============================================================
+# Python
+# ============================================================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# ============================================================
+# Claude Code (makine-spesifik)
+# ============================================================
+.claude/
+
+# ============================================================
+# IDE / OS
+# ============================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
