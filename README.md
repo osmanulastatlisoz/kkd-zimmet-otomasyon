@@ -1,4 +1,7 @@
-# TCH Zimmet Belgesi Otomasyon Sistemi
+# Zimmet Belgesi Otomasyon Sistemi
+
+> 🚀 **Bu aracın güncel sürümü ve 12 kardeş araç** tek depoda toplandı:
+> **[liman-depo-otomasyon →](https://github.com/osmanulastatlisoz/liman-depo-otomasyon)**
 
 Personel için kişiselleştirilmiş **kişisel koruyucu donanım (KKD) zimmet belgesi** oluşturma, işaretleme ve yazdırma otomasyonu. ~700-800 personel, 5 renk kategorisi (gri, kırmızı, lacivert, mavi, turuncu) + ofis/saha alt grupları.
 
